@@ -8,8 +8,10 @@ import java.util.*;
 public class EmployeeManager {
     public static void main(String[] args) {
         // Check arguments
-        if (args[0].equals("l")) {
+        if (args.length == 0) {
+            System.out.println("No arguments provided.");
             System.out.println("Loading data ...");
+        }else
             try {
                 BufferedReader r = new BufferedReader(
                         new InputStreamReader(
@@ -141,5 +143,4 @@ public class EmployeeManager {
             }
             System.out.println("Data Deleted.");
         }
-    }
-}
+    }}
